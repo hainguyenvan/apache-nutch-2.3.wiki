@@ -23,7 +23,7 @@ JAVA_HOME="/usr/lib/jvm/jdk1.7.0_79"
 + Kiểm tra java trên máy
 ```
 $ source /etc/environment
-$ java --version
+$ java -version
 ```
 
 ## 2. Cài Ant 
