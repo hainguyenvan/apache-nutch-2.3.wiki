@@ -18,6 +18,7 @@ wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2F
 + Xét Java_Home
 ```
 # nano /etc/environment
+# JAVA_HOME="/usr/lib/jvm/jdk1.7.0_79"
 ```
 + Kiểm tra Java trên máy
 ```
