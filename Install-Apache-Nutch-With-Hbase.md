@@ -1,19 +1,16 @@
 ## 1. Cài đặt Java
-+ Downloads java 
-```
-http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-```
++ Downloads Java : http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 + Tạo một thư mục jvm
 ```
-sudo mkdir /usr/lib/jvm/
+# mkdir /usr/lib/jvm/
 ```
 + Di chuyển vào thư mục jdk vừa downloads và chạy
 ```
-sudo mv jdk1.7.0_x/ /usr/lib/jvm/jdk1.7.0_x
+# mv jdk1.7.0_x/ /usr/lib/jvm/jdk1.7.0_x
 ```
-+ Cài đặt java
++ Cài đặt Java
 ```
-sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_x/jre/bin/java 0
+# update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_x/jre/bin/java 0
 ```
 + Xét Java_Home
 ```
@@ -195,8 +192,8 @@ gora.datastore.default=org.apache.gora.hbase.store.HBaseStore
 ```
 + Chạy các lệnh sau để build nutch
 ```
-ant eclipse -verbose
-ant runtime
+$ ant eclipse -verbose
+$ ant runtime
 ```
 + Crawler với Nutch
 ```
