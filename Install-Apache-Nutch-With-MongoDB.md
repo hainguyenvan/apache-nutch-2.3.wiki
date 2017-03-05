@@ -1,5 +1,8 @@
 ## 1. Cài đặt Java
-+ Downloads java: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
++ Downloads Java
+```
+wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jdk/7u79-b15/jdk-7u79-linux-x64.tar.gz"
+```
 + Tạo một thư mục jvm
 ```
 # mkdir /usr/lib/jvm/
