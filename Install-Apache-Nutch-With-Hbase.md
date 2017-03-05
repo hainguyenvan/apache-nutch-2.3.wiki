@@ -23,7 +23,7 @@ wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2F
 + Kiểm tra Java trên máy
 ```
 $ source /etc/environment
-$ java --version
+$ java -version
 ```
 
 ## 2. Cài Ant 
