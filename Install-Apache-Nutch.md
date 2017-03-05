@@ -1,9 +1,5 @@
-# Build apache-nutch-2.3 trên Ubuntu
 ## 1. Cài đặt java trên máy của bạn
-+ Downloads java 
-```
-http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-```
++ Downloads java: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 + Tạo một thư mục jvm
 ```
 sudo mkdir /usr/lib/jvm/
@@ -106,7 +102,7 @@ https://www.elastic.co/blog/elasticsearch-1-7-3-released
 ```
 $ELASTICH_ROOT/bin ./elastich
 ```
-+ Cổng  web elastich là:9200
++ Cổng  web elastich là:**9200**
 
 ## 5.Cài đặt apache-nutch-2.3
 + Downloads apache-nutch-2.3 và giải nén 
