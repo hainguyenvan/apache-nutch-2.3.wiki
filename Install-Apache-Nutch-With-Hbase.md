@@ -42,7 +42,7 @@ $ ant --version
 ## 3. Cài Hbase 
 + Downloads Hbase version 0.94.27: https://www.apache.org/dist/hbase/
 
-+ Giaỉ nén h=Hbase
++ Giaỉ nén Hbase
 + Thêm đường dẫn Java vào file $HBASE_HOME/conf/hbase-env.sh
 ```
 export JAVA_HOME=/usr/lib/jvm/jdk1.7.0_79/
@@ -101,15 +101,15 @@ $ELASTICH_ROOT/bin ./elastich
 
 ## 5.Cài đặt apache-nutch-2.3
 + Downloads apache-nutch-2.3 và giải nén : http://nutch.apache.org/
-+ Them cau hinh vao file NUTCH_ROOT/ivy/ivy.xml
++ Thêm cấu hình vào file NUTCH_ROOT/ivy/ivy.xml
 ```
 <dependency org="org.apache.gora" name="gora-hbase" rev="0.5" conf="*->default" />
  ```
-+ Them cau hinh vao file $NUCTH_ROOT/conf/gora.properties
++ Thêm cấu hình vào file $NUCTH_ROOT/conf/gora.properties
 ```
 gora.datastore.default=org.apache.gora.hbase.store.HBaseStore
 ```
-+ Them cau hinh vao file $NUTCH_ROOT/conf/nutch_site.xml
++ Thêm cấu hình vào file $NUTCH_ROOT/conf/nutch_site.xml
 ```
 <?xml version="1.0"?>
 <?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
@@ -168,7 +168,7 @@ gora.datastore.default=org.apache.gora.hbase.store.HBaseStore
   </property>
 </configuration>
 ```
-+ Them cau hinh vao file $NUTCH_ROOT/conf/hbase-site.xml
++ Thêm cấu hình vào file $NUTCH_ROOT/conf/hbase-site.xml
 ```
 <configuration>
   <property>
@@ -193,12 +193,12 @@ gora.datastore.default=org.apache.gora.hbase.store.HBaseStore
   </property>
 </configuration>
 ```
-+ Chay cac lenh sau de build nutch
++ Chạy các lệnh sau để build nutch
 ```
 ant eclipse -verbose
 ant runtime
 ```
-+ Crawler voi nutch
++ Crawler với Nutch
 ```
 file:///home/rombk/Downloads/crawler/seed/urls
 Inject : ./nutch inject file:///home/rombk/Downloads/crawler/seed/urls
