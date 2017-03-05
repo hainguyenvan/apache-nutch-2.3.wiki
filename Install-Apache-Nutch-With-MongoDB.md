@@ -19,8 +19,8 @@ JAVA_HOME="/usr/lib/jvm/jdk1.7.0_79"
 ```
 + Kiểm tra java trên máy
 ```
-source /etc/environment
-java --version
+$ source /etc/environment
+$ java --version
 ```
 
 ## 2. Cài Ant 
@@ -41,7 +41,7 @@ $ ant --version
 + Giải nén
 + Chạy elastich
 ```
-$ELASTICH_ROOT/bin ./elastich
+$ ELASTICH_ROOT/bin ./elastich
 ```
 + Cổng  web elastich là:**9200**
 
@@ -59,14 +59,12 @@ echo "deb http://repo.mongodb.org/apt/debian wheezy/mongodb-org/3.0 main" | sudo
 ```
 + Kiểm tra mongo trên máy
 ```
-mongod --version
+$ mongod --version
 ```
 
 ## 4.Cài đặt apache-nutch-2.3
-+ Downloads apache-nutch-2.3 và giải nén 
-```
-http://nutch.apache.org/
-```
++ Downloads apache-nutch-2.3 và giải nén : http://nutch.apache.org/
+
 + Them cau hinh vao file NUTCH_ROOT/ivy/ivy.xml
 ```
 <dependency org="org.apache.gora" name="gora-mongodb" rev="0.5" conf="*->default" />
