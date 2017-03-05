@@ -69,7 +69,7 @@ export JAVA_HOME=/usr/lib/jvm/jdk1.7.0_79/
   </property>
 </configuration>
 ```
-+ Thêm cấu hình vào file  $HBASE_HOME/confregionservers
++ Thêm cấu hình vào file  $HBASE_HOME/conf/regionservers
 ```
 crawler.io
 ```
