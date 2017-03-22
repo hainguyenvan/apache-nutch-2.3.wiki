@@ -28,4 +28,4 @@ public class HttpEquiv {
  ```
 HttpEquiv httpEquiv = new HttpEquiv();
 content = httpEquiv.replaceHttpEquiv(content);
-``
+```
