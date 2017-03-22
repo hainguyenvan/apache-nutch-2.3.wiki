@@ -1,2 +1,2 @@
 + Download Intellij
-+ [Import nutch intellij](https://drive.google.com/file/d/0B0LfMXe0s2XxZmk5V1RZNGJQZnc/view?usp=sharing)
++ Set conf nutch run source by [image](vhttps://drive.google.com/open?id=0B0LfMXe0s2XxY2RDM0RkbTJ2Rnc)
