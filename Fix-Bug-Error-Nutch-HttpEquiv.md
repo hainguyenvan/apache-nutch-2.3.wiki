@@ -1,4 +1,5 @@
 + Thêm cấu hình sau vào plugin **protocol-httpclient**
+```
 public class HttpEquiv {
     public byte[] replaceHttpEquiv(byte[] html){
         try{
@@ -22,6 +23,9 @@ public class HttpEquiv {
         return html;
     }
 }
+```
 + Thêm đoạn code sau vào class **HttpReponse.clss dòng 173 **: 
- HttpEquiv httpEquiv = new HttpEquiv();
- content = httpEquiv.replaceHttpEquiv(content);
+ ```
+HttpEquiv httpEquiv = new HttpEquiv();
+content = httpEquiv.replaceHttpEquiv(content);
+``
