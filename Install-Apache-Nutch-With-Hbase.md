@@ -210,6 +210,10 @@ Updatedb : ./nutch updatedb -all
 Index : ./nutch index -all
 ```
 
+## Note
+![](https://cdn-enterprise.discourse.org/elastic/uploads/default/original/2X/3/318f4161463e107bce23e296704aa27525e0e585.png)
++ https://discuss.elastic.co/t/kibana-version-for-elasticsearch-1-7-5/45219/2
+
 ## Tham khảo
 + http://wiki.apache.org/nutch/Presentations?action=AttachFile&do=get&target=apachecon09.pdf
 
