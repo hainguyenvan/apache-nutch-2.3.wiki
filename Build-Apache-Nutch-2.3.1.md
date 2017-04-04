@@ -23,9 +23,9 @@
 </configuration>
 ```
 
-### 2. Elasticsearch
+### 2. Elasticsearch 1.7.5
 
-### 3. Kibana
+### 3. Kibana 4.1.1
 
 ### 4. Apache Nutch 2.3.1
 + Cấu hình mọi thứ như phiên bản **Apache nutch 2.3**
